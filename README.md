@@ -37,8 +37,7 @@ pip install streamlit requests pandas plotly
 3. Replace the placeholder API key in the code:
 
    Open the `weather_tracker.py` file and replace the line:
-   ```python
-   api_key = "b69e40835bb2e01a5053fcd164322df9"  # Replace with your API key with your actual WeatherStack API key.
+   Replace with your API key with your actual WeatherStack API key.
 
 ### Step 3: Run the Application
 
